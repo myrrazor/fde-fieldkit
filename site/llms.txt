@@ -18,16 +18,21 @@ Each of the eight shipped tools is a plugin package. v0.3.0 is not on PyPI yet
 `fieldkit plugin add <tool> --wheelhouse DIR` resolves Field Kit packages from
 that directory — not from PyPI.
 
+## Documentation
+
+- [Installation and plugin guide](https://fde-fieldkit.vercel.app/docs/plugins.html)
+- [Command reference and examples](https://fde-fieldkit.vercel.app/docs/index.html)
+
 ## Eight shipped Field Kit plugins
 
-- xray: local schema, type, null, outlier, and PII profiling for csv, tsv, xlsx, json, and jsonl.
-- scrub: deterministic PII replacement with realistic fakes and optional reversible mappings.
-- mimic: learn an editable YAML data specification and generate seeded synthetic rows.
-- datadiff: compare schema, keyed rows, and per-column value drift between two dumps.
-- debrief: turn a tagged engagement log into markdown or HTML stakeholder status.
-- tell: ten local stylometric checks, opt-in remote detector adapters, and deterministic slop cleanup.
-- netwatch: local metadata-only agent network evidence, destination policy, and a control room for supervised launch, observation-only attachment, reports, and managed policy.
-- awcp: local WorkloadSpec checks, version diffs, and golden-suite scoring. Does not call a model or a control plane.
+- [xray](https://fde-fieldkit.vercel.app/docs/xray.html): local schema, type, null, outlier, and PII profiling for csv, tsv, xlsx, json, and jsonl.
+- [scrub](https://fde-fieldkit.vercel.app/docs/scrub.html): deterministic PII replacement with realistic fakes and optional reversible mappings.
+- [mimic](https://fde-fieldkit.vercel.app/docs/mimic.html): learn an editable YAML data specification and generate seeded synthetic rows.
+- [datadiff](https://fde-fieldkit.vercel.app/docs/datadiff.html): compare schema, keyed rows, and per-column value drift between two dumps.
+- [debrief](https://fde-fieldkit.vercel.app/docs/debrief.html): turn a tagged engagement log into markdown or HTML stakeholder status.
+- [tell](https://fde-fieldkit.vercel.app/docs/tell.html): ten local stylometric checks, opt-in remote detector adapters, and deterministic slop cleanup.
+- [netwatch](https://fde-fieldkit.vercel.app/docs/netwatch.html): local metadata-only agent network evidence, destination policy, and a control room for supervised launch, observation-only attachment, reports, and managed policy.
+- [awcp](https://fde-fieldkit.vercel.app/docs/awcp.html): local WorkloadSpec checks, version diffs, and golden-suite scoring. Does not call a model or a control plane.
 
 ## Important limits
 
